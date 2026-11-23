@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/testbots-logo.png" width="100" />
+  <img src="./assets/testbotsai.png" width="240" />
 </p>
 
 # TestBot GitHub Action
